@@ -1,0 +1,1 @@
+![ModeloDeNegocio](https://imgur.com/KAhCZCy.png)
