@@ -1,7 +1,7 @@
 # Contexto de Negócio
 
 ## **Negócio**
-A Beauty Delivery é uma empresa que reune as melhores profissionais na área de beleza e oferece seus serviços de beleza em modo delivery sem que você precise sair de casa, esses são: unhas, massagem, maquiagem, depilação, cabelos e barbearia. Estamos presentes na cidade de São Paulo e, em breve, expandido para outras cidades e estados. É só agendar data e horário (entre às 07h e às 22h) e, pronto, seu serviço será realizado em sua casa. Seu pagamento também é realizado de maneira fácil, o mesmo é realizado no momento do agendamento pelo aplicativo por meio de cartão de crédito.
+A Beauty Delivery é uma empresa que reúne as melhores profissionais na área de beleza e oferece seus serviços de beleza em modo delivery sem que você precise sair de casa, esses são: unhas, massagem, maquiagem, depilação, cabelos e barbearia. Estamos presentes na cidade de São Paulo e, em breve, expandido para outras cidades e estados. É só agendar data e horário (entre às 07h e às 22h) e, pronto, seu serviço será realizado em sua casa. Seu pagamento também é realizado de maneira fácil, o mesmo é realizado no momento do agendamento pelo aplicativo por meio de cartão de crédito.
 
 ## **Membros**
 
