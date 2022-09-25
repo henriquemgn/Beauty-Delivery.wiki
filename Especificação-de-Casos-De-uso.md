@@ -1,3 +1,7 @@
+
+![image](https://user-images.githubusercontent.com/32944009/192165719-dd844c75-b136-4663-a4a6-92b8e80f56a1.png)
+
+
 |Casos de uso Enviar Solicitação de Serviço |Visão Cliente |
 | ------------- | ------------- |
 | Nome  | Enviar Solicitação de Serviço  |
@@ -32,5 +36,5 @@
 ### Passo 9 - Nenhum funcionário aceita solicitação
 |Ações do Cliente | Ações do Sistema |Ações do Gestor|
 | ------------- | ------------- |------------- |
-|||8- Gestor informa cliente que no horário indicado não há disponibilidade do serviço selecionado|
+|||8- Gestor informa cliente que no horário e endereço indicados não há disponibilidade do serviço selecionado|
 
